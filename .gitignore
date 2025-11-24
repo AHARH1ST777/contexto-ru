@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/venv/
+backend/games.db
+backend/*.tar
+backend/russian_nouns.txt
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
